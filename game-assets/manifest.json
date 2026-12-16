@@ -1,0 +1,2840 @@
+{
+  "bundles": [
+    {
+      "name": "default",
+      "assets": []
+    },
+    {
+      "name": "bird-hunter",
+      "assets": [
+        {
+          "alias": [
+            "bird-hunter/audio/bgm/bird-hunter-normal-loop.wav",
+            "bird-hunter/audio/bgm/bird-hunter-normal-loop",
+            "bird-hunter-normal-loop.wav",
+            "bird-hunter-normal-loop"
+          ],
+          "src": [
+            "bird-hunter/audio/bgm/bird-hunter-normal-loop-qlzScQ.mp3",
+            "bird-hunter/audio/bgm/bird-hunter-normal-loop-m-ii.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/audio/bgm/bird-hunter-studio-loop.ogg",
+            "bird-hunter/audio/bgm/bird-hunter-studio-loop",
+            "bird-hunter-studio-loop.ogg",
+            "bird-hunter-studio-loop"
+          ],
+          "src": [
+            "bird-hunter/audio/bgm/bird-hunter-studio-loop-UIUrsA.mp3",
+            "bird-hunter/audio/bgm/bird-hunter-studio-loop-2NvX3Q.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-accent.wav",
+            "bird-hunter/audio/sfx/bird-hunter-studio-accent",
+            "bird-hunter-studio-accent.wav",
+            "bird-hunter-studio-accent"
+          ],
+          "src": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-accent-syxh.mp3",
+            "bird-hunter/audio/sfx/bird-hunter-studio-accent-35YPGw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-loop.wav",
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-loop",
+            "bird-hunter-studio-reel-loop.wav",
+            "bird-hunter-studio-reel-loop"
+          ],
+          "src": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-loop-wAg3wA.ogg",
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-loop-9Qk7Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-start.wav",
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-start",
+            "bird-hunter-studio-reel-start.wav",
+            "bird-hunter-studio-reel-start"
+          ],
+          "src": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-start-uWbENw.mp3",
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-start-_5mgAA.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-stop.wav",
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-stop",
+            "bird-hunter-studio-reel-stop.wav",
+            "bird-hunter-studio-reel-stop"
+          ],
+          "src": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-stop-u3tfAg.ogg",
+            "bird-hunter/audio/sfx/bird-hunter-studio-reel-stop-nDT9Tw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-win.wav",
+            "bird-hunter/audio/sfx/bird-hunter-studio-win",
+            "bird-hunter-studio-win.wav",
+            "bird-hunter-studio-win"
+          ],
+          "src": [
+            "bird-hunter/audio/sfx/bird-hunter-studio-win-UkO2HA.ogg",
+            "bird-hunter/audio/sfx/bird-hunter-studio-win-mqrYUQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/audio/sfx/button-click.wav",
+            "bird-hunter/audio/sfx/button-click"
+          ],
+          "src": [
+            "bird-hunter/audio/sfx/button-click-hM746g.ogg",
+            "bird-hunter/audio/sfx/button-click-8618Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/background/bird-hunter-dawn-studio.webp",
+            "bird-hunter/background/bird-hunter-dawn-studio",
+            "bird-hunter-dawn-studio.webp",
+            "bird-hunter-dawn-studio"
+          ],
+          "src": [
+            "bird-hunter/background/bird-hunter-dawn-studio-hcbirQ.webp",
+            "bird-hunter/background/bird-hunter-dawn-studio-aE3jcw@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/background/bird-hunter-ridge-wide.webp",
+            "bird-hunter/background/bird-hunter-ridge-wide",
+            "bird-hunter-ridge-wide.webp",
+            "bird-hunter-ridge-wide"
+          ],
+          "src": [
+            "bird-hunter/background/bird-hunter-ridge-wide-Y-1fbg.webp",
+            "bird-hunter/background/bird-hunter-ridge-wide-eqzdZw@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "bird-hunter/symbol"
+          ],
+          "src": [
+            "bird-hunter/symbol-pdR9@0.5x.png.json",
+            "bird-hunter/symbol-95dneA.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "dragon-palace",
+      "assets": [
+        {
+          "alias": [
+            "dragon-palace/audio/bgm/dragon-palace-normal-loop.wav",
+            "dragon-palace/audio/bgm/dragon-palace-normal-loop",
+            "dragon-palace-normal-loop.wav",
+            "dragon-palace-normal-loop"
+          ],
+          "src": [
+            "dragon-palace/audio/bgm/dragon-palace-normal-loop-WDlM.ogg",
+            "dragon-palace/audio/bgm/dragon-palace-normal-loop-rOiJUA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/bgm/dragon-palace-studio-loop.ogg",
+            "dragon-palace/audio/bgm/dragon-palace-studio-loop",
+            "dragon-palace-studio-loop.ogg",
+            "dragon-palace-studio-loop"
+          ],
+          "src": [
+            "dragon-palace/audio/bgm/dragon-palace-studio-loop-gvkqQA.mp3",
+            "dragon-palace/audio/bgm/dragon-palace-studio-loop-dP8EhA.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/button-click.wav",
+            "dragon-palace/audio/sfx/button-click"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/button-click-VFGH.ogg",
+            "dragon-palace/audio/sfx/button-click-8618Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-reel-spin.wav",
+            "dragon-palace/audio/sfx/dragon-palace-reel-spin",
+            "dragon-palace-reel-spin.wav",
+            "dragon-palace-reel-spin"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-reel-spin-ub2szA.ogg",
+            "dragon-palace/audio/sfx/dragon-palace-reel-spin-9GJwDw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-reel-start.wav",
+            "dragon-palace/audio/sfx/dragon-palace-reel-start",
+            "dragon-palace-reel-start.wav",
+            "dragon-palace-reel-start"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-reel-start-xodQkw.mp3",
+            "dragon-palace/audio/sfx/dragon-palace-reel-start-VekdtA.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-reel-stop.wav",
+            "dragon-palace/audio/sfx/dragon-palace-reel-stop",
+            "dragon-palace-reel-stop.wav",
+            "dragon-palace-reel-stop"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-reel-stop-awGXIA.mp3",
+            "dragon-palace/audio/sfx/dragon-palace-reel-stop-3IQWHw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-accent.wav",
+            "dragon-palace/audio/sfx/dragon-palace-studio-accent",
+            "dragon-palace-studio-accent.wav",
+            "dragon-palace-studio-accent"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-accent-xPCr3g.mp3",
+            "dragon-palace/audio/sfx/dragon-palace-studio-accent-_ezZ0w.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-loop.wav",
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-loop",
+            "dragon-palace-studio-reel-loop.wav",
+            "dragon-palace-studio-reel-loop"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-loop-9ZO1Pw.ogg",
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-loop-8faJQQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-start.wav",
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-start",
+            "dragon-palace-studio-reel-start.wav",
+            "dragon-palace-studio-reel-start"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-start-xEbvbw.ogg",
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-start-0xlqLQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-stop.wav",
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-stop",
+            "dragon-palace-studio-reel-stop.wav",
+            "dragon-palace-studio-reel-stop"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-stop-u5qw-g.ogg",
+            "dragon-palace/audio/sfx/dragon-palace-studio-reel-stop-eIDgjw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-win.wav",
+            "dragon-palace/audio/sfx/dragon-palace-studio-win",
+            "dragon-palace-studio-win.wav",
+            "dragon-palace-studio-win"
+          ],
+          "src": [
+            "dragon-palace/audio/sfx/dragon-palace-studio-win-PNBSzQ.ogg",
+            "dragon-palace/audio/sfx/dragon-palace-studio-win-NK56jQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/background/dragon-palace-studio.webp",
+            "dragon-palace/background/dragon-palace-studio",
+            "dragon-palace-studio.webp",
+            "dragon-palace-studio"
+          ],
+          "src": [
+            "dragon-palace/background/dragon-palace-studio-UFUVzQ.webp",
+            "dragon-palace/background/dragon-palace-studio-O0QyVg@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/background/dragon-palace-wide.webp",
+            "dragon-palace/background/dragon-palace-wide",
+            "dragon-palace-wide.webp",
+            "dragon-palace-wide"
+          ],
+          "src": [
+            "dragon-palace/background/dragon-palace-wide-iVHQFg@0.5x.webp",
+            "dragon-palace/background/dragon-palace-wide-_4PEVA.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/background/yonggungjeon-0011-0000.jpg",
+            "dragon-palace/background/yonggungjeon-0011-0000",
+            "yonggungjeon-0011-0000.jpg",
+            "yonggungjeon-0011-0000"
+          ],
+          "src": [
+            "dragon-palace/background/yonggungjeon-0011-0000-vAbbrw@0.5x.jpg",
+            "dragon-palace/background/yonggungjeon-0011-0000-U2fe7w.jpg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/background/yonggungjeon2-0013-0000.jpg",
+            "dragon-palace/background/yonggungjeon2-0013-0000",
+            "yonggungjeon2-0013-0000.jpg",
+            "yonggungjeon2-0013-0000"
+          ],
+          "src": [
+            "dragon-palace/background/yonggungjeon2-0013-0000-wGD_4w@0.5x.jpg",
+            "dragon-palace/background/yonggungjeon2-0013-0000-PMxlzg.jpg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "dragon-palace/symbol"
+          ],
+          "src": [
+            "dragon-palace/symbol-U2SZcA@0.5x.png.json",
+            "dragon-palace/symbol-g_8zuA.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "fishing",
+      "assets": [
+        {
+          "alias": [
+            "fishing/audio/bgm/fishing-bg00.wav",
+            "fishing/audio/bgm/fishing-bg00",
+            "fishing-bg00.wav",
+            "fishing-bg00"
+          ],
+          "src": [
+            "fishing/audio/bgm/fishing-bg00-G7L5YQ.ogg",
+            "fishing/audio/bgm/fishing-bg00--dycOA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/bgm/fishing-normal-loop.wav",
+            "fishing/audio/bgm/fishing-normal-loop",
+            "fishing-normal-loop.wav",
+            "fishing-normal-loop"
+          ],
+          "src": [
+            "fishing/audio/bgm/fishing-normal-loop-wFf0vA.mp3",
+            "fishing/audio/bgm/fishing-normal-loop-E8adLw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/button-click.wav",
+            "fishing/audio/sfx/button-click"
+          ],
+          "src": [
+            "fishing/audio/sfx/button-click-IHikHQ.ogg",
+            "fishing/audio/sfx/button-click-8618Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fish-catch.wav",
+            "fishing/audio/sfx/fish-catch",
+            "fish-catch.wav",
+            "fish-catch"
+          ],
+          "src": [
+            "fishing/audio/sfx/fish-catch-oF3haQ.ogg",
+            "fishing/audio/sfx/fish-catch-Oc72vA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-bubble-reel-spin.wav",
+            "fishing/audio/sfx/fishing-bubble-reel-spin",
+            "fishing-bubble-reel-spin.wav",
+            "fishing-bubble-reel-spin"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-bubble-reel-spin-XWv6hw.ogg",
+            "fishing/audio/sfx/fishing-bubble-reel-spin-u22xBg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-bubble-reel-start.wav",
+            "fishing/audio/sfx/fishing-bubble-reel-start",
+            "fishing-bubble-reel-start.wav",
+            "fishing-bubble-reel-start"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-bubble-reel-start-X44uhA.mp3",
+            "fishing/audio/sfx/fishing-bubble-reel-start-4bmHqQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-bubble-reel-stop.wav",
+            "fishing/audio/sfx/fishing-bubble-reel-stop",
+            "fishing-bubble-reel-stop.wav",
+            "fishing-bubble-reel-stop"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-bubble-reel-stop-yaK5dA.mp3",
+            "fishing/audio/sfx/fishing-bubble-reel-stop-QvQDyg.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-reel-spin.wav",
+            "fishing/audio/sfx/fishing-reel-spin",
+            "fishing-reel-spin.wav",
+            "fishing-reel-spin"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-reel-spin-siJucA.ogg",
+            "fishing/audio/sfx/fishing-reel-spin-i3GiLQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-reel-stop.wav",
+            "fishing/audio/sfx/fishing-reel-stop",
+            "fishing-reel-stop.wav",
+            "fishing-reel-stop"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-reel-stop-FXi2_A.ogg",
+            "fishing/audio/sfx/fishing-reel-stop-dnkSyg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-studio-accent.wav",
+            "fishing/audio/sfx/fishing-studio-accent",
+            "fishing-studio-accent.wav",
+            "fishing-studio-accent"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-studio-accent-L5JIqQ.ogg",
+            "fishing/audio/sfx/fishing-studio-accent-09cWoA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-studio-reel-start.wav",
+            "fishing/audio/sfx/fishing-studio-reel-start",
+            "fishing-studio-reel-start.wav",
+            "fishing-studio-reel-start"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-studio-reel-start-SrKQwg.mp3",
+            "fishing/audio/sfx/fishing-studio-reel-start-mHT5.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/fishing-studio-win.wav",
+            "fishing/audio/sfx/fishing-studio-win",
+            "fishing-studio-win.wav",
+            "fishing-studio-win"
+          ],
+          "src": [
+            "fishing/audio/sfx/fishing-studio-win-difT6Q.ogg",
+            "fishing/audio/sfx/fishing-studio-win--cZOyA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/audio/sfx/win-line-1.wav",
+            "fishing/audio/sfx/win-line-1",
+            "win-line-1.wav",
+            "win-line-1"
+          ],
+          "src": [
+            "fishing/audio/sfx/win-line-1-p2WoPQ.mp3",
+            "fishing/audio/sfx/win-line-1-FWDcsA.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/background/fishing-reef-studio.webp",
+            "fishing/background/fishing-reef-studio",
+            "fishing-reef-studio.webp",
+            "fishing-reef-studio"
+          ],
+          "src": [
+            "fishing/background/fishing-reef-studio-anWM5w@0.5x.webp",
+            "fishing/background/fishing-reef-studio-2GInQA.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fishing/symbol"
+          ],
+          "src": [
+            "fishing/symbol-Ts70Qw@0.5x.png.json",
+            "fishing/symbol-mcNrrA.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "fruit",
+      "assets": [
+        {
+          "alias": [
+            "fruit/audio/bgm/fruit-fever-loop.wav",
+            "fruit/audio/bgm/fruit-fever-loop",
+            "fruit-fever-loop.wav",
+            "fruit-fever-loop"
+          ],
+          "src": [
+            "fruit/audio/bgm/fruit-fever-loop-M0VESg.mp3",
+            "fruit/audio/bgm/fruit-fever-loop-8exHRQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/bgm/fruit-normal-loop.wav",
+            "fruit/audio/bgm/fruit-normal-loop",
+            "fruit-normal-loop.wav",
+            "fruit-normal-loop"
+          ],
+          "src": [
+            "fruit/audio/bgm/fruit-normal-loop-zV2EXg.mp3",
+            "fruit/audio/bgm/fruit-normal-loop-O805Gw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/bgm/fruit-studio-loop.ogg",
+            "fruit/audio/bgm/fruit-studio-loop",
+            "fruit-studio-loop.ogg",
+            "fruit-studio-loop"
+          ],
+          "src": [
+            "fruit/audio/bgm/fruit-studio-loop-zx7liQ.ogg",
+            "fruit/audio/bgm/fruit-studio-loop-zidSLw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/battle-ocean-bang-ship.wav",
+            "fruit/audio/sfx/battle-ocean-bang-ship",
+            "battle-ocean-bang-ship.wav",
+            "battle-ocean-bang-ship"
+          ],
+          "src": [
+            "fruit/audio/sfx/battle-ocean-bang-ship-hbkdzQ.mp3",
+            "fruit/audio/sfx/battle-ocean-bang-ship-Evyf7w.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/battle-ocean-bang-sub.wav",
+            "fruit/audio/sfx/battle-ocean-bang-sub",
+            "battle-ocean-bang-sub.wav",
+            "battle-ocean-bang-sub"
+          ],
+          "src": [
+            "fruit/audio/sfx/battle-ocean-bang-sub-N-Z_.mp3",
+            "fruit/audio/sfx/battle-ocean-bang-sub-mcYQ9A.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/button-click.wav",
+            "fruit/audio/sfx/button-click"
+          ],
+          "src": [
+            "fruit/audio/sfx/button-click-lRruPQ.ogg",
+            "fruit/audio/sfx/button-click-8618Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-arcade-reel-spin.wav",
+            "fruit/audio/sfx/fruit-arcade-reel-spin",
+            "fruit-arcade-reel-spin.wav",
+            "fruit-arcade-reel-spin"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-arcade-reel-spin-viAM.mp3",
+            "fruit/audio/sfx/fruit-arcade-reel-spin-EwF4xw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-arcade-reel-start.wav",
+            "fruit/audio/sfx/fruit-arcade-reel-start",
+            "fruit-arcade-reel-start.wav",
+            "fruit-arcade-reel-start"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-arcade-reel-start-KhZdNQ.mp3",
+            "fruit/audio/sfx/fruit-arcade-reel-start-dz51NQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-arcade-reel-stop.wav",
+            "fruit/audio/sfx/fruit-arcade-reel-stop",
+            "fruit-arcade-reel-stop.wav",
+            "fruit-arcade-reel-stop"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-arcade-reel-stop-PNjSlg.ogg",
+            "fruit/audio/sfx/fruit-arcade-reel-stop-KnSC9Q.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-bg01-card-flip.wav",
+            "fruit/audio/sfx/fruit-bg01-card-flip",
+            "fruit-bg01-card-flip.wav",
+            "fruit-bg01-card-flip"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-bg01-card-flip-X2sxEg.ogg",
+            "fruit/audio/sfx/fruit-bg01-card-flip-FLrl7Q.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-bg01-collect.wav",
+            "fruit/audio/sfx/fruit-bg01-collect",
+            "fruit-bg01-collect.wav",
+            "fruit-bg01-collect"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-bg01-collect-Mipl0Q.ogg",
+            "fruit/audio/sfx/fruit-bg01-collect-FTZX5g.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-bg01-draw.wav",
+            "fruit/audio/sfx/fruit-bg01-draw",
+            "fruit-bg01-draw.wav",
+            "fruit-bg01-draw"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-bg01-draw-v7yW6w.mp3",
+            "fruit/audio/sfx/fruit-bg01-draw-3Y0Oiw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-bg01-lose.wav",
+            "fruit/audio/sfx/fruit-bg01-lose",
+            "fruit-bg01-lose.wav",
+            "fruit-bg01-lose"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-bg01-lose-u_or1w.ogg",
+            "fruit/audio/sfx/fruit-bg01-lose-MZ9b9Q.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-bg01-win-fanfare.wav",
+            "fruit/audio/sfx/fruit-bg01-win-fanfare",
+            "fruit-bg01-win-fanfare.wav",
+            "fruit-bg01-win-fanfare"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-bg01-win-fanfare-1MoWtQ.mp3",
+            "fruit/audio/sfx/fruit-bg01-win-fanfare-_QKn5A.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-ceremony-777.wav",
+            "fruit/audio/sfx/fruit-ceremony-777",
+            "fruit-ceremony-777.wav",
+            "fruit-ceremony-777"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-ceremony-777-Ur2u.mp3",
+            "fruit/audio/sfx/fruit-ceremony-777-Ql8U1Q.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-ceremony-bar-1-2.wav",
+            "fruit/audio/sfx/fruit-ceremony-bar-1-2",
+            "fruit-ceremony-bar-1-2.wav",
+            "fruit-ceremony-bar-1-2"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-ceremony-bar-1-2-uE2C1Q.ogg",
+            "fruit/audio/sfx/fruit-ceremony-bar-1-2-LFZj2A.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-ceremony-bar-3-star.wav",
+            "fruit/audio/sfx/fruit-ceremony-bar-3-star",
+            "fruit-ceremony-bar-3-star.wav",
+            "fruit-ceremony-bar-3-star"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-ceremony-bar-3-star-j39sEA.ogg",
+            "fruit/audio/sfx/fruit-ceremony-bar-3-star-foIqRg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-ceremony-bell.wav",
+            "fruit/audio/sfx/fruit-ceremony-bell",
+            "fruit-ceremony-bell.wav",
+            "fruit-ceremony-bell"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-ceremony-bell-ZjBdXg.mp3",
+            "fruit/audio/sfx/fruit-ceremony-bell-dtaKEw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-ceremony-fruit-any-bar.wav",
+            "fruit/audio/sfx/fruit-ceremony-fruit-any-bar",
+            "fruit-ceremony-fruit-any-bar.wav",
+            "fruit-ceremony-fruit-any-bar"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-ceremony-fruit-any-bar-JHVZIg.mp3",
+            "fruit/audio/sfx/fruit-ceremony-fruit-any-bar-Eeg41g.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-ceremony-seven.wav",
+            "fruit/audio/sfx/fruit-ceremony-seven",
+            "fruit-ceremony-seven.wav",
+            "fruit-ceremony-seven"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-ceremony-seven-u2e8Ig.mp3",
+            "fruit/audio/sfx/fruit-ceremony-seven-cbdZ7w.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-ceremony-super-bar.wav",
+            "fruit/audio/sfx/fruit-ceremony-super-bar",
+            "fruit-ceremony-super-bar.wav",
+            "fruit-ceremony-super-bar"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-ceremony-super-bar-oh3FQw.mp3",
+            "fruit/audio/sfx/fruit-ceremony-super-bar-9l3m7w.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-classic-pool-add.wav",
+            "fruit/audio/sfx/fruit-classic-pool-add",
+            "fruit-classic-pool-add.wav",
+            "fruit-classic-pool-add"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-classic-pool-add-WJZVwQ.ogg",
+            "fruit/audio/sfx/fruit-classic-pool-add-PjFkIQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-classic-pool-award.wav",
+            "fruit/audio/sfx/fruit-classic-pool-award",
+            "fruit-classic-pool-award.wav",
+            "fruit-classic-pool-award"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-classic-pool-award-v4iktg.mp3",
+            "fruit/audio/sfx/fruit-classic-pool-award-nqZ_-A.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-credit-increase.wav",
+            "fruit/audio/sfx/fruit-credit-increase",
+            "fruit-credit-increase.wav",
+            "fruit-credit-increase"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-credit-increase-oLDdxw.mp3",
+            "fruit/audio/sfx/fruit-credit-increase-fxs2MQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-fever-enter.wav",
+            "fruit/audio/sfx/fruit-fever-enter",
+            "fruit-fever-enter.wav",
+            "fruit-fever-enter"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-fever-enter-tCzPag.ogg",
+            "fruit/audio/sfx/fruit-fever-enter-kJINPw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-fever-exit.wav",
+            "fruit/audio/sfx/fruit-fever-exit",
+            "fruit-fever-exit.wav",
+            "fruit-fever-exit"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-fever-exit-oVG5cQ.mp3",
+            "fruit/audio/sfx/fruit-fever-exit-c9zNFQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-fever-retrigger.wav",
+            "fruit/audio/sfx/fruit-fever-retrigger",
+            "fruit-fever-retrigger.wav",
+            "fruit-fever-retrigger"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-fever-retrigger-QLbUgg.ogg",
+            "fruit/audio/sfx/fruit-fever-retrigger-Ihd4Mw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-royale-cutscene.wav",
+            "fruit/audio/sfx/fruit-royale-cutscene",
+            "fruit-royale-cutscene.wav",
+            "fruit-royale-cutscene"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-royale-cutscene-vjpKcw.ogg",
+            "fruit/audio/sfx/fruit-royale-cutscene-JMR6sg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-royale-joker-burst.wav",
+            "fruit/audio/sfx/fruit-royale-joker-burst",
+            "fruit-royale-joker-burst.wav",
+            "fruit-royale-joker-burst"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-royale-joker-burst-yBp0.mp3",
+            "fruit/audio/sfx/fruit-royale-joker-burst-8SOdxg.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-royale-joker-expand.wav",
+            "fruit/audio/sfx/fruit-royale-joker-expand",
+            "fruit-royale-joker-expand.wav",
+            "fruit-royale-joker-expand"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-royale-joker-expand-XpiWYw.mp3",
+            "fruit/audio/sfx/fruit-royale-joker-expand-0eWQBQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-royale-multiplier-rise.wav",
+            "fruit/audio/sfx/fruit-royale-multiplier-rise",
+            "fruit-royale-multiplier-rise.wav",
+            "fruit-royale-multiplier-rise"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-royale-multiplier-rise-oHtK.ogg",
+            "fruit/audio/sfx/fruit-royale-multiplier-rise-O0Mgyg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-royale-orb-impact.wav",
+            "fruit/audio/sfx/fruit-royale-orb-impact",
+            "fruit-royale-orb-impact.wav",
+            "fruit-royale-orb-impact"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-royale-orb-impact-WZRW6g.mp3",
+            "fruit/audio/sfx/fruit-royale-orb-impact-RFigVg.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-royale-scatter-land.wav",
+            "fruit/audio/sfx/fruit-royale-scatter-land",
+            "fruit-royale-scatter-land.wav",
+            "fruit-royale-scatter-land"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-royale-scatter-land-zohcHQ.ogg",
+            "fruit/audio/sfx/fruit-royale-scatter-land-NCgMLA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-royale-wild-transform.wav",
+            "fruit/audio/sfx/fruit-royale-wild-transform",
+            "fruit-royale-wild-transform.wav",
+            "fruit-royale-wild-transform"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-royale-wild-transform-OBUGHQ.ogg",
+            "fruit/audio/sfx/fruit-royale-wild-transform-3nWZAQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-score-transfer.wav",
+            "fruit/audio/sfx/fruit-score-transfer",
+            "fruit-score-transfer.wav",
+            "fruit-score-transfer"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-score-transfer-YDiOPw.ogg",
+            "fruit/audio/sfx/fruit-score-transfer-ufumfQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-story-chip-fever.wav",
+            "fruit/audio/sfx/fruit-story-chip-fever",
+            "fruit-story-chip-fever.wav",
+            "fruit-story-chip-fever"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-story-chip-fever-h-B7ZA.mp3",
+            "fruit/audio/sfx/fruit-story-chip-fever-b7HPxQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-story-chip-multiplier.wav",
+            "fruit/audio/sfx/fruit-story-chip-multiplier",
+            "fruit-story-chip-multiplier.wav",
+            "fruit-story-chip-multiplier"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-story-chip-multiplier-ZvwzyA.ogg",
+            "fruit/audio/sfx/fruit-story-chip-multiplier-bxN7Qg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-story-hold-lock.wav",
+            "fruit/audio/sfx/fruit-story-hold-lock",
+            "fruit-story-hold-lock.wav",
+            "fruit-story-hold-lock"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-story-hold-lock-FMnE4A.mp3",
+            "fruit/audio/sfx/fruit-story-hold-lock-5AGtOg.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-story-hold-ready.wav",
+            "fruit/audio/sfx/fruit-story-hold-ready",
+            "fruit-story-hold-ready.wav",
+            "fruit-story-hold-ready"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-story-hold-ready-k1EZSg.ogg",
+            "fruit/audio/sfx/fruit-story-hold-ready-Ffdzpg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-story-reel-reverse.wav",
+            "fruit/audio/sfx/fruit-story-reel-reverse",
+            "fruit-story-reel-reverse.wav",
+            "fruit-story-reel-reverse"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-story-reel-reverse-KInAjQ.mp3",
+            "fruit/audio/sfx/fruit-story-reel-reverse--AM7sQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-story-storm.wav",
+            "fruit/audio/sfx/fruit-story-storm",
+            "fruit-story-storm.wav",
+            "fruit-story-storm"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-story-storm-Z0b2OQ.ogg",
+            "fruit/audio/sfx/fruit-story-storm-38ZWRw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-story-upgrade.wav",
+            "fruit/audio/sfx/fruit-story-upgrade",
+            "fruit-story-upgrade.wav",
+            "fruit-story-upgrade"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-story-upgrade-uYTshw.mp3",
+            "fruit/audio/sfx/fruit-story-upgrade-agP3UQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-studio-accent.wav",
+            "fruit/audio/sfx/fruit-studio-accent",
+            "fruit-studio-accent.wav",
+            "fruit-studio-accent"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-studio-accent-YqrlUw.mp3",
+            "fruit/audio/sfx/fruit-studio-accent-1wghHQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-studio-reel-loop.wav",
+            "fruit/audio/sfx/fruit-studio-reel-loop",
+            "fruit-studio-reel-loop.wav",
+            "fruit-studio-reel-loop"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-studio-reel-loop-syF6lg.ogg",
+            "fruit/audio/sfx/fruit-studio-reel-loop-pAaYVg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-studio-reel-start.wav",
+            "fruit/audio/sfx/fruit-studio-reel-start",
+            "fruit-studio-reel-start.wav",
+            "fruit-studio-reel-start"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-studio-reel-start-Hh-73w.mp3",
+            "fruit/audio/sfx/fruit-studio-reel-start-6oSOlA.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-studio-reel-stop.wav",
+            "fruit/audio/sfx/fruit-studio-reel-stop",
+            "fruit-studio-reel-stop.wav",
+            "fruit-studio-reel-stop"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-studio-reel-stop-xM1YzQ.ogg",
+            "fruit/audio/sfx/fruit-studio-reel-stop-eIDgjw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/audio/sfx/fruit-studio-win.wav",
+            "fruit/audio/sfx/fruit-studio-win",
+            "fruit-studio-win.wav",
+            "fruit-studio-win"
+          ],
+          "src": [
+            "fruit/audio/sfx/fruit-studio-win-zJVnhA.ogg",
+            "fruit/audio/sfx/fruit-studio-win-Ha7lnw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/background/classic-cabinet-bg.jpg",
+            "fruit/background/classic-cabinet-bg",
+            "classic-cabinet-bg.jpg",
+            "classic-cabinet-bg"
+          ],
+          "src": [
+            "fruit/background/classic-cabinet-bg-JLPhyA@0.5x.jpg",
+            "fruit/background/classic-cabinet-bg-glX6aw.jpg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/background/fruit-bg01-felt.png",
+            "fruit/background/fruit-bg01-felt",
+            "fruit-bg01-felt.png",
+            "fruit-bg01-felt"
+          ],
+          "src": [
+            "fruit/background/fruit-bg01-felt-oEoCcg@0.5x.png",
+            "fruit/background/fruit-bg01-felt-KW2PnA.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/background/fruit-fever-bg.jpg",
+            "fruit/background/fruit-fever-bg",
+            "fruit-fever-bg.jpg",
+            "fruit-fever-bg"
+          ],
+          "src": [
+            "fruit/background/fruit-fever-bg-FdjOvA@0.5x.jpg",
+            "fruit/background/fruit-fever-bg-5-2bCw.jpg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/background/fruit-normal-bg.jpg",
+            "fruit/background/fruit-normal-bg",
+            "fruit-normal-bg.jpg",
+            "fruit-normal-bg"
+          ],
+          "src": [
+            "fruit/background/fruit-normal-bg-Xflncg@0.5x.jpg",
+            "fruit/background/fruit-normal-bg-JKfBYg.jpg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/background/fruit-royale-cutscene-bg.jpg",
+            "fruit/background/fruit-royale-cutscene-bg",
+            "fruit-royale-cutscene-bg.jpg",
+            "fruit-royale-cutscene-bg"
+          ],
+          "src": [
+            "fruit/background/fruit-royale-cutscene-bg-F7RxwQ.jpg",
+            "fruit/background/fruit-royale-cutscene-bg-Ebdr@0.5x.jpg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/background/fruit-story-storm-bg.jpg",
+            "fruit/background/fruit-story-storm-bg",
+            "fruit-story-storm-bg.jpg",
+            "fruit-story-storm-bg"
+          ],
+          "src": [
+            "fruit/background/fruit-story-storm-bg-oU3R2Q.jpg",
+            "fruit/background/fruit-story-storm-bg-OT7-9g@0.5x.jpg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/effect/fruit-gold-coin.png",
+            "fruit/effect/fruit-gold-coin",
+            "fruit-gold-coin.png",
+            "fruit-gold-coin"
+          ],
+          "src": [
+            "fruit/effect/fruit-gold-coin-eVlP4Q@0.5x.png",
+            "fruit/effect/fruit-gold-coin-1fwZfg.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/effect/fruit-ruby.png",
+            "fruit/effect/fruit-ruby",
+            "fruit-ruby.png",
+            "fruit-ruby"
+          ],
+          "src": [
+            "fruit/effect/fruit-ruby-lwf-.png",
+            "fruit/effect/fruit-ruby-lkBdsQ@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/interface/fruit-carousel.webp",
+            "fruit/interface/fruit-carousel",
+            "fruit-carousel.webp",
+            "fruit-carousel"
+          ],
+          "src": [
+            "fruit/interface/fruit-carousel-mgSLTw@0.5x.webp",
+            "fruit/interface/fruit-carousel-2eaBnA.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/interface/fruit-story-hold.png",
+            "fruit/interface/fruit-story-hold",
+            "fruit-story-hold.png",
+            "fruit-story-hold"
+          ],
+          "src": [
+            "fruit/interface/fruit-story-hold-zyfsfA@0.5x.png",
+            "fruit/interface/fruit-story-hold-ijqigg.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/object/fruit-bg01-card-back.png",
+            "fruit/object/fruit-bg01-card-back",
+            "fruit-bg01-card-back.png",
+            "fruit-bg01-card-back"
+          ],
+          "src": [
+            "fruit/object/fruit-bg01-card-back-P5f4uQ@0.5x.png",
+            "fruit/object/fruit-bg01-card-back-9LBaAw.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/object/fruit-royale-multiplier-orb.png",
+            "fruit/object/fruit-royale-multiplier-orb",
+            "fruit-royale-multiplier-orb.png",
+            "fruit-royale-multiplier-orb"
+          ],
+          "src": [
+            "fruit/object/fruit-royale-multiplier-orb-iB8ukA@0.5x.png",
+            "fruit/object/fruit-royale-multiplier-orb-0OaM0g.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "fruit/symbol"
+          ],
+          "src": [
+            "fruit/symbol-Y6FGSQ@0.5x.png.json",
+            "fruit/symbol-s_QRvQ.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "icefish",
+      "assets": [
+        {
+          "alias": [
+            "icefish/audio/bgm/icefish-00-bgm0.ogg",
+            "icefish/audio/bgm/icefish-00-bgm0",
+            "icefish-00-bgm0.ogg",
+            "icefish-00-bgm0"
+          ],
+          "src": [
+            "icefish/audio/bgm/icefish-00-bgm0-KzdLmQ.ogg",
+            "icefish/audio/bgm/icefish-00-bgm0-koup.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/bgm/icefish-normal-loop.wav",
+            "icefish/audio/bgm/icefish-normal-loop",
+            "icefish-normal-loop.wav",
+            "icefish-normal-loop"
+          ],
+          "src": [
+            "icefish/audio/bgm/icefish-normal-loop-IACWNg.ogg",
+            "icefish/audio/bgm/icefish-normal-loop-3fSKCQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/button-click.wav",
+            "icefish/audio/sfx/button-click"
+          ],
+          "src": [
+            "icefish/audio/sfx/button-click-OYqFTg.ogg",
+            "icefish/audio/sfx/button-click-8618Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-11-spin.ogg",
+            "icefish/audio/sfx/icefish-11-spin",
+            "icefish-11-spin.ogg",
+            "icefish-11-spin"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-11-spin-5cm4kw.mp3",
+            "icefish/audio/sfx/icefish-11-spin-11h6lQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-12-rstop.ogg",
+            "icefish/audio/sfx/icefish-12-rstop",
+            "icefish-12-rstop.ogg",
+            "icefish-12-rstop"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-12-rstop-Z0xN6A.mp3",
+            "icefish/audio/sfx/icefish-12-rstop-c0OsUQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-reel-spin.wav",
+            "icefish/audio/sfx/icefish-reel-spin",
+            "icefish-reel-spin.wav",
+            "icefish-reel-spin"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-reel-spin-HZyH7w.ogg",
+            "icefish/audio/sfx/icefish-reel-spin--eIJ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-reel-start.wav",
+            "icefish/audio/sfx/icefish-reel-start",
+            "icefish-reel-start.wav",
+            "icefish-reel-start"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-reel-start-lfs3xg.mp3",
+            "icefish/audio/sfx/icefish-reel-start--zNP-w.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-reel-stop.wav",
+            "icefish/audio/sfx/icefish-reel-stop",
+            "icefish-reel-stop.wav",
+            "icefish-reel-stop"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-reel-stop-E6C7mw.mp3",
+            "icefish/audio/sfx/icefish-reel-stop-5gHk_A.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-studio-accent.wav",
+            "icefish/audio/sfx/icefish-studio-accent",
+            "icefish-studio-accent.wav",
+            "icefish-studio-accent"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-studio-accent-zZe-Ew.mp3",
+            "icefish/audio/sfx/icefish-studio-accent-YwiIFA.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-studio-reel-start.wav",
+            "icefish/audio/sfx/icefish-studio-reel-start",
+            "icefish-studio-reel-start.wav",
+            "icefish-studio-reel-start"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-studio-reel-start-POIy4A.mp3",
+            "icefish/audio/sfx/icefish-studio-reel-start-EStp.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/audio/sfx/icefish-studio-win.wav",
+            "icefish/audio/sfx/icefish-studio-win",
+            "icefish-studio-win.wav",
+            "icefish-studio-win"
+          ],
+          "src": [
+            "icefish/audio/sfx/icefish-studio-win-KnS9hA.ogg",
+            "icefish/audio/sfx/icefish-studio-win-FIp-gA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/background/icefish-cold-reef-wide.webp",
+            "icefish/background/icefish-cold-reef-wide",
+            "icefish-cold-reef-wide.webp",
+            "icefish-cold-reef-wide"
+          ],
+          "src": [
+            "icefish/background/icefish-cold-reef-wide-ji8Wcg.webp",
+            "icefish/background/icefish-cold-reef-wide-iED2fw@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/background/icefish-day-studio.webp",
+            "icefish/background/icefish-day-studio",
+            "icefish-day-studio.webp",
+            "icefish-day-studio"
+          ],
+          "src": [
+            "icefish/background/icefish-day-studio-P3S3RA@0.5x.webp",
+            "icefish/background/icefish-day-studio-hZ3ZgA.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/background/icefish-night-studio.webp",
+            "icefish/background/icefish-night-studio",
+            "icefish-night-studio.webp",
+            "icefish-night-studio"
+          ],
+          "src": [
+            "icefish/background/icefish-night-studio-tSLt5Q.webp",
+            "icefish/background/icefish-night-studio-NPJjww@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "icefish/symbol"
+          ],
+          "src": [
+            "icefish/symbol-MU52OA.png.json",
+            "icefish/symbol-IAORTg@0.5x.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "mystery",
+      "assets": [
+        {
+          "alias": [
+            "mystery/background/mystery-grove-wide.webp",
+            "mystery/background/mystery-grove-wide",
+            "mystery-grove-wide.webp",
+            "mystery-grove-wide"
+          ],
+          "src": [
+            "mystery/background/mystery-grove-wide-RFvAhA@0.5x.webp",
+            "mystery/background/mystery-grove-wide-pXDSoA.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_00.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_00",
+            "a09_ceramic-jar-action-01_00.png",
+            "a09_ceramic-jar-action-01_00"
+          ],
+          "src": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_00-qJ-E9w.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_00-2u95kw@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_01.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_01",
+            "a09_ceramic-jar-action-01_01.png",
+            "a09_ceramic-jar-action-01_01"
+          ],
+          "src": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_01-ymimRA@0.5x.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_01-Po741A.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_02.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_02",
+            "a09_ceramic-jar-action-01_02.png",
+            "a09_ceramic-jar-action-01_02"
+          ],
+          "src": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_02-MhNisw@0.5x.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_02--4_Img.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_03.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_03",
+            "a09_ceramic-jar-action-01_03.png",
+            "a09_ceramic-jar-action-01_03"
+          ],
+          "src": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_03-9WSv.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_03-0KQZFg@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_04.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_04",
+            "a09_ceramic-jar-action-01_04.png",
+            "a09_ceramic-jar-action-01_04"
+          ],
+          "src": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_04-sm8r6A@0.5x.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_04-PjS8Gg.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_05.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_05",
+            "a09_ceramic-jar-action-01_05.png",
+            "a09_ceramic-jar-action-01_05"
+          ],
+          "src": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_05-hmQXTQ@0.5x.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_05-5uPHEQ.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_06.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_06",
+            "a09_ceramic-jar-action-01_06.png",
+            "a09_ceramic-jar-action-01_06"
+          ],
+          "src": [
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_06-9pJTUw.png",
+            "mystery/effect/ceramic-jar/a09_ceramic-jar-action-01_06-6ostUQ@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_00.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_00",
+            "a26_treasure-chest-action-01_00.png",
+            "a26_treasure-chest-action-01_00"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_00-RToxUw@0.5x.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_00-fUnymw.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_01.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_01",
+            "a26_treasure-chest-action-01_01.png",
+            "a26_treasure-chest-action-01_01"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_01-xai0Yw.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_01-g1fxTQ@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_02.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_02",
+            "a26_treasure-chest-action-01_02.png",
+            "a26_treasure-chest-action-01_02"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_02-S1yKjA.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_02-8CMuCw@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_03.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_03",
+            "a26_treasure-chest-action-01_03.png",
+            "a26_treasure-chest-action-01_03"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_03-zvp6og.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_03-ktVjrQ@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_04.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_04",
+            "a26_treasure-chest-action-01_04.png",
+            "a26_treasure-chest-action-01_04"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_04-vdNESQ.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_04-1KbD5Q@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_05.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_05",
+            "a26_treasure-chest-action-01_05.png",
+            "a26_treasure-chest-action-01_05"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_05-qwZz-A@0.5x.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_05-_isArA.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_06.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_06",
+            "a26_treasure-chest-action-01_06.png",
+            "a26_treasure-chest-action-01_06"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_06-XltPoQ.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_06-wXxfyg@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_07.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_07",
+            "a26_treasure-chest-action-01_07.png",
+            "a26_treasure-chest-action-01_07"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_07-tfXsOQ@0.5x.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_07-sb7SWQ.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_08.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_08",
+            "a26_treasure-chest-action-01_08.png",
+            "a26_treasure-chest-action-01_08"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_08-EU9Jmw.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_08-4R3h@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_09.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_09",
+            "a26_treasure-chest-action-01_09.png",
+            "a26_treasure-chest-action-01_09"
+          ],
+          "src": [
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_09-OY6NFQ.png",
+            "mystery/effect/treasure-chest/a26_treasure-chest-action-01_09-cMiRKA@0.5x.png"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "mystery/symbol"
+          ],
+          "src": [
+            "mystery/symbol-PI-6TQ@0.5x.png.json",
+            "mystery/symbol-nbrl9Q.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "planet999",
+      "assets": [
+        {
+          "alias": [
+            "planet999/audio/bgm/planet999-studio-loop.ogg",
+            "planet999/audio/bgm/planet999-studio-loop",
+            "planet999-studio-loop.ogg",
+            "planet999-studio-loop"
+          ],
+          "src": [
+            "planet999/audio/bgm/planet999-studio-loop-V_NRMw.ogg",
+            "planet999/audio/bgm/planet999-studio-loop-suYSOg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/bgm/treasure-island-normal-loop.wav",
+            "planet999/audio/bgm/treasure-island-normal-loop",
+            "treasure-island-normal-loop.wav",
+            "treasure-island-normal-loop"
+          ],
+          "src": [
+            "planet999/audio/bgm/treasure-island-normal-loop-ZeT56g.ogg",
+            "planet999/audio/bgm/treasure-island-normal-loop-fS9V2A.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/button-click.wav",
+            "planet999/audio/sfx/button-click"
+          ],
+          "src": [
+            "planet999/audio/sfx/button-click-Prkwwg.ogg",
+            "planet999/audio/sfx/button-click-8618Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/planet999-studio-accent.wav",
+            "planet999/audio/sfx/planet999-studio-accent",
+            "planet999-studio-accent.wav",
+            "planet999-studio-accent"
+          ],
+          "src": [
+            "planet999/audio/sfx/planet999-studio-accent-MVUKEA.ogg",
+            "planet999/audio/sfx/planet999-studio-accent-HXg2.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/planet999-studio-reel-loop.wav",
+            "planet999/audio/sfx/planet999-studio-reel-loop",
+            "planet999-studio-reel-loop.wav",
+            "planet999-studio-reel-loop"
+          ],
+          "src": [
+            "planet999/audio/sfx/planet999-studio-reel-loop-u7QJUg.mp3",
+            "planet999/audio/sfx/planet999-studio-reel-loop-_wbEZw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/planet999-studio-reel-start.wav",
+            "planet999/audio/sfx/planet999-studio-reel-start",
+            "planet999-studio-reel-start.wav",
+            "planet999-studio-reel-start"
+          ],
+          "src": [
+            "planet999/audio/sfx/planet999-studio-reel-start-TdGYZQ.ogg",
+            "planet999/audio/sfx/planet999-studio-reel-start-1P0kbg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/planet999-studio-reel-stop.wav",
+            "planet999/audio/sfx/planet999-studio-reel-stop",
+            "planet999-studio-reel-stop.wav",
+            "planet999-studio-reel-stop"
+          ],
+          "src": [
+            "planet999/audio/sfx/planet999-studio-reel-stop-oaBiQQ.ogg",
+            "planet999/audio/sfx/planet999-studio-reel-stop-jWRQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/planet999-studio-win.wav",
+            "planet999/audio/sfx/planet999-studio-win",
+            "planet999-studio-win.wav",
+            "planet999-studio-win"
+          ],
+          "src": [
+            "planet999/audio/sfx/planet999-studio-win-Rw4QTQ.ogg",
+            "planet999/audio/sfx/planet999-studio-win-c20pYA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/treasure-island-reel-spin.wav",
+            "planet999/audio/sfx/treasure-island-reel-spin",
+            "treasure-island-reel-spin.wav",
+            "treasure-island-reel-spin"
+          ],
+          "src": [
+            "planet999/audio/sfx/treasure-island-reel-spin-LyUW0w.ogg",
+            "planet999/audio/sfx/treasure-island-reel-spin-dONDFw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/treasure-island-reel-start.wav",
+            "planet999/audio/sfx/treasure-island-reel-start",
+            "treasure-island-reel-start.wav",
+            "treasure-island-reel-start"
+          ],
+          "src": [
+            "planet999/audio/sfx/treasure-island-reel-start-nuWTQA.ogg",
+            "planet999/audio/sfx/treasure-island-reel-start-mkgRPQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/audio/sfx/treasure-island-reel-stop.wav",
+            "planet999/audio/sfx/treasure-island-reel-stop",
+            "treasure-island-reel-stop.wav",
+            "treasure-island-reel-stop"
+          ],
+          "src": [
+            "planet999/audio/sfx/treasure-island-reel-stop-J5tYWQ.ogg",
+            "planet999/audio/sfx/treasure-island-reel-stop-ID8g8Q.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/background/treasure-island-jungle-chart.webp",
+            "planet999/background/treasure-island-jungle-chart",
+            "treasure-island-jungle-chart.webp",
+            "treasure-island-jungle-chart"
+          ],
+          "src": [
+            "planet999/background/treasure-island-jungle-chart-Fwdu6A.webp",
+            "planet999/background/treasure-island-jungle-chart-ff5vpg@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/background/treasure-island-reef-chart.webp",
+            "planet999/background/treasure-island-reef-chart",
+            "treasure-island-reef-chart.webp",
+            "treasure-island-reef-chart"
+          ],
+          "src": [
+            "planet999/background/treasure-island-reef-chart-9rnQ.webp",
+            "planet999/background/treasure-island-reef-chart-6pO16w@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/background/treasure-island-wreck-wide.webp",
+            "planet999/background/treasure-island-wreck-wide",
+            "treasure-island-wreck-wide.webp",
+            "treasure-island-wreck-wide"
+          ],
+          "src": [
+            "planet999/background/treasure-island-wreck-wide-idoiFg@0.5x.webp",
+            "planet999/background/treasure-island-wreck-wide-5_yDBw.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "planet999/symbol"
+          ],
+          "src": [
+            "planet999/symbol-OdqqEg.png.json",
+            "planet999/symbol-3Qc9eQ@0.5x.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "seahawk",
+      "assets": [
+        {
+          "alias": [
+            "seahawk/audio/bgm/seahawk-normal-loop.wav",
+            "seahawk/audio/bgm/seahawk-normal-loop",
+            "seahawk-normal-loop.wav",
+            "seahawk-normal-loop"
+          ],
+          "src": [
+            "seahawk/audio/bgm/seahawk-normal-loop-LWyRgw.ogg",
+            "seahawk/audio/bgm/seahawk-normal-loop-HjdH5A.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/bgm/seahawk-studio-loop.ogg",
+            "seahawk/audio/bgm/seahawk-studio-loop",
+            "seahawk-studio-loop.ogg",
+            "seahawk-studio-loop"
+          ],
+          "src": [
+            "seahawk/audio/bgm/seahawk-studio-loop-zTcxyA.ogg",
+            "seahawk/audio/bgm/seahawk-studio-loop-ZPeJnA.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/button-click.wav",
+            "seahawk/audio/sfx/button-click"
+          ],
+          "src": [
+            "seahawk/audio/sfx/button-click-T5ygKw.ogg",
+            "seahawk/audio/sfx/button-click-8618Dg.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-reel-spin.wav",
+            "seahawk/audio/sfx/seahawk-reel-spin",
+            "seahawk-reel-spin.wav",
+            "seahawk-reel-spin"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-reel-spin-rwbzKg.mp3",
+            "seahawk/audio/sfx/seahawk-reel-spin-dvEtxg.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-reel-start.wav",
+            "seahawk/audio/sfx/seahawk-reel-start",
+            "seahawk-reel-start.wav",
+            "seahawk-reel-start"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-reel-start-UVSntA.ogg",
+            "seahawk/audio/sfx/seahawk-reel-start-IVBm-A.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-reel-stop.wav",
+            "seahawk/audio/sfx/seahawk-reel-stop",
+            "seahawk-reel-stop.wav",
+            "seahawk-reel-stop"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-reel-stop-GFg5RQ.ogg",
+            "seahawk/audio/sfx/seahawk-reel-stop--LtsOw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-start.wav",
+            "seahawk/audio/sfx/seahawk-start",
+            "seahawk-start.wav",
+            "seahawk-start"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-start-P1ubBQ.ogg",
+            "seahawk/audio/sfx/seahawk-start--3iN0g.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-studio-accent.wav",
+            "seahawk/audio/sfx/seahawk-studio-accent",
+            "seahawk-studio-accent.wav",
+            "seahawk-studio-accent"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-studio-accent-nCT15w.ogg",
+            "seahawk/audio/sfx/seahawk-studio-accent-cAM5ng.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-studio-reel-loop.wav",
+            "seahawk/audio/sfx/seahawk-studio-reel-loop",
+            "seahawk-studio-reel-loop.wav",
+            "seahawk-studio-reel-loop"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-studio-reel-loop-xmM9Vg.ogg",
+            "seahawk/audio/sfx/seahawk-studio-reel-loop-9uqgiQ.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-studio-reel-start.wav",
+            "seahawk/audio/sfx/seahawk-studio-reel-start",
+            "seahawk-studio-reel-start.wav",
+            "seahawk-studio-reel-start"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-studio-reel-start-mEHn3g.mp3",
+            "seahawk/audio/sfx/seahawk-studio-reel-start-5r4LUw.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-studio-reel-stop.wav",
+            "seahawk/audio/sfx/seahawk-studio-reel-stop",
+            "seahawk-studio-reel-stop.wav",
+            "seahawk-studio-reel-stop"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-studio-reel-stop-kJdeDA.ogg",
+            "seahawk/audio/sfx/seahawk-studio-reel-stop-eIDgjw.mp3"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/audio/sfx/seahawk-studio-win.wav",
+            "seahawk/audio/sfx/seahawk-studio-win",
+            "seahawk-studio-win.wav",
+            "seahawk-studio-win"
+          ],
+          "src": [
+            "seahawk/audio/sfx/seahawk-studio-win-hsvC0g.mp3",
+            "seahawk/audio/sfx/seahawk-studio-win-9NdBoQ.ogg"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/background/seahawk-coast-wide.webp",
+            "seahawk/background/seahawk-coast-wide",
+            "seahawk-coast-wide.webp",
+            "seahawk-coast-wide"
+          ],
+          "src": [
+            "seahawk/background/seahawk-coast-wide-yKt3kg.webp",
+            "seahawk/background/seahawk-coast-wide-xP2-mw@0.5x.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/background/seahawk-fleet-studio.webp",
+            "seahawk/background/seahawk-fleet-studio",
+            "seahawk-fleet-studio.webp",
+            "seahawk-fleet-studio"
+          ],
+          "src": [
+            "seahawk/background/seahawk-fleet-studio-MKLeGw@0.5x.webp",
+            "seahawk/background/seahawk-fleet-studio-5JPtkg.webp"
+          ],
+          "data": {
+            "tags": {
+              "m": true
+            }
+          }
+        },
+        {
+          "alias": [
+            "seahawk/symbol"
+          ],
+          "src": [
+            "seahawk/symbol-jp-uqw@0.5x.png.json",
+            "seahawk/symbol-hYI-.png.json"
+          ],
+          "data": {
+            "tags": {
+              "m": true,
+              "tps": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
